@@ -2,7 +2,7 @@
 title: "Curriculum Vitae"
 ---
 
-[Download CV (PDF)](/path/to/cv.pdf){.btn .btn-primary}
+**[Download CV (PDF)](files/CV_Danila_Maroz.pdf)**
 
 ## Education
 

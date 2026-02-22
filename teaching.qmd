@@ -1,0 +1,51 @@
+---
+title: "Teaching"
+---
+
+## Harvard University
+
+### Graduate Econometrics
+
+**Econometric Methods for Applied Research**
+Teaching Fellow for Prof. Will Dobbie, 2023
+
+**Time Series Analysis**
+Teaching Fellow for Prof. Anna Mikusheva, 2022
+
+**Advanced Topics in Econometrics**
+Teaching Fellow for Prof. Bryan Graham, 2021
+
+**Principles of Econometrics (core)**
+Teaching Fellow for Prof. Elie Tamer, 2020
+
+---
+
+### Undergraduate Courses
+
+**Introduction to Econometrics**
+Teaching Fellow for Prof. Davide Pettenuzzo, 2022
+
+**Intermediate Macroeconomics**
+Teaching Fellow for Prof. Chris Foote, 2021, 2022
+
+**Economics of European Integration**
+Teaching Fellow for Prof. Hans-Helmut Kotz, 2021
+
+---
+
+## Bocconi University
+
+**Introductory Financial Econometrics**
+Teaching Fellow for Prof. Carlo Favero, 2017
+
+---
+
+## Teaching Interests
+
+My teaching focuses on:
+
+- Applied econometric methods
+- Time series analysis
+- Causal inference
+- Macroeconomic theory
+- Empirical research methods
