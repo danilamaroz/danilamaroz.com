@@ -7,74 +7,102 @@
     "text": "Download CV (PDF)"
   },
   {
+    "objectID": "cv.html#employment",
+    "href": "cv.html#employment",
+    "title": "Curriculum Vitae",
+    "section": "Employment",
+    "text": "Employment\nEconomist II | Amazon, New York | Jul 2026 – present\nPostdoctoral Scientist | Amazon, New York | Sep 2024 – Jul 2026"
+  },
+  {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\n\nPhD in Economics | Harvard University | 2018 - 2024\n\nPrimary fields: Macroeconomics and Econometrics\n\n\nAdvisors: James H. Stock, Anna Mikusheva, Gabriel Chodorow-Reich\n\n\nMSc in Economics and Social Sciences | Bocconi University | 2015 - 2018\nBA in Economics and Business | LUISS University | 2012 - 2015"
+    "text": "Education\n\nPhD in Economics | Harvard University | 2018 – 2024\n\nFields: Macroeconomics, Econometrics\n\n\nCommittee: James H. Stock, Anna Mikusheva, Gabriel Chodorow-Reich\n\n\nDissertation Completion Fellowship, Harvard GSAS (2023–24)\n\n\nMSc in Economics and Social Sciences, summa cum laude | Bocconi University | 2015 – 2018\nBA in Economics and Business, summa cum laude | LUISS University | 2012 – 2015"
   },
   {
-    "objectID": "cv.html#work-experience",
-    "href": "cv.html#work-experience",
+    "objectID": "cv.html#working-papers",
+    "href": "cv.html#working-papers",
     "title": "Curriculum Vitae",
-    "section": "Work Experience",
-    "text": "Work Experience\n\nPostdoctoral Researcher | Amazon, New York | 2024 - Present\n\nSCOT Topline Science Team\n\n\nMacroeconomic forecasting, causal analysis, state space modeling\n\nTeaching Fellow & Assistant | Harvard & Bocconi | 2017 - 2023\n\nPhD-level econometrics, undergraduate macro and econometrics\n\nResearch Assistant | Harvard & Bocconi | 2017 - 2020\n\nNBER working papers, fiscal policy research"
+    "section": "Working Papers",
+    "text": "Working Papers\nComovement of Economic Activity During the Covid Recession (with James H. Stock and Mark W. Watson), December 2021\nNegative Control Identification of Monetary Policy, April 2024\nSee Research for abstracts."
   },
   {
-    "objectID": "cv.html#technical-skills",
-    "href": "cv.html#technical-skills",
+    "objectID": "cv.html#professional-service",
+    "href": "cv.html#professional-service",
     "title": "Curriculum Vitae",
-    "section": "Technical Skills",
-    "text": "Technical Skills\nProgramming: R, Python, Julia, MATLAB, SQL\nTools: PyTorch, Pyro, LLM APIs, Git, LaTeX\nMethods: State space models, BVARs, SVARs, PCA, DiD, causal inference, GMM"
+    "section": "Professional Service",
+    "text": "Professional Service\nReferee, Journal of Applied Econometrics"
+  },
+  {
+    "objectID": "cv.html#teaching",
+    "href": "cv.html#teaching",
+    "title": "Curriculum Vitae",
+    "section": "Teaching",
+    "text": "Teaching\nTeaching Fellow at Harvard University (2020–2023) for graduate courses in econometrics and time series and for undergraduate courses in econometrics and macroeconomics; Teaching Fellow at Bocconi University (2017). See Teaching for details."
+  },
+  {
+    "objectID": "cv.html#research-assistance",
+    "href": "cv.html#research-assistance",
+    "title": "Curriculum Vitae",
+    "section": "Research Assistance",
+    "text": "Research Assistance\n“Reopening Scenarios,” NBER (Baqaee, Farhi, Mina, Stock), 2020\n“Identification of and Correction for Publication Bias” (Andrews and Kasy), 2019\n“Austerity: When It Works and When It Doesn’t” (Alesina, Favero, Giavazzi), 2017–2018"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\nProgramming: Python, R, Julia, MATLAB, SQL\nMethods: State space models, Bayesian VARs, structural VARs, dynamic factor models, causal inference"
   },
   {
     "objectID": "cv.html#languages",
     "href": "cv.html#languages",
     "title": "Curriculum Vitae",
     "section": "Languages",
-    "text": "Languages\nBelarusian (Native) | Russian (Native) | English (Fluent) | Italian (Fluent) | French (Conversational)"
+    "text": "Languages\nBelarusian (native), Russian (native), English (fluent), Italian (fluent), French (intermediate)"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Danila Maroz",
     "section": "",
-    "text": "Postdoctoral Researcher | Amazon | New York, NY\nDeveloping macroeconomic forecasting models and conducting causal inference research using state space methods and time series econometrics.\nCV | Research Email: danila dot maroz at gmail dot com\nPhD in Economics | Harvard University | 2024 MSc in Economics | Bocconi University | 2018 BA in Economics | LUISS University | 2015\nI received my PhD in Economics from Harvard University in 2024, specializing in Macroeconomics and Econometrics. My advisors were James H. Stock, Anna Mikusheva, and Gabriel Chodorow-Reich."
+    "text": "Economist II | Amazon | New York, NY\nI am an economist working on macroeconomic forecasting, time series econometrics and causal inference. I joined Amazon in 2024 as a Postdoctoral Scientist and became an Economist II in 2026.\nI received my PhD in Economics from Harvard University in 2024, where I was advised by James H. Stock, Anna Mikusheva and Gabriel Chodorow-Reich. Before that, I studied at Bocconi University (MSc) and LUISS University (BA).\nCV (PDF) | Google Scholar | Research Email: danila dot maroz at gmail dot com"
   },
   {
     "objectID": "index.html#danila-maroz",
     "href": "index.html#danila-maroz",
     "title": "Danila Maroz",
     "section": "",
-    "text": "Postdoctoral Researcher | Amazon | New York, NY\nDeveloping macroeconomic forecasting models and conducting causal inference research using state space methods and time series econometrics.\nCV | Research Email: danila dot maroz at gmail dot com\nPhD in Economics | Harvard University | 2024 MSc in Economics | Bocconi University | 2018 BA in Economics | LUISS University | 2015"
+    "text": "Economist II | Amazon | New York, NY\nI am an economist working on macroeconomic forecasting, time series econometrics and causal inference. I joined Amazon in 2024 as a Postdoctoral Scientist and became an Economist II in 2026.\nI received my PhD in Economics from Harvard University in 2024, where I was advised by James H. Stock, Anna Mikusheva and Gabriel Chodorow-Reich. Before that, I studied at Bocconi University (MSc) and LUISS University (BA).\nCV (PDF) | Google Scholar | Research Email: danila dot maroz at gmail dot com"
   },
   {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
     "title": "Danila Maroz",
     "section": "Research Interests",
-    "text": "Research Interests\nMy research focuses on developing and applying econometric methods in macroeconomic contexts, particularly in data-rich environments. I work with:\n\nState space models (Bayesian and frequentist)\nCausal inference methods\nTime series econometrics\nMacroeconomic forecasting"
+    "text": "Research Interests\nBayesian and frequentist state space models, structural VAR identification, dynamic factor models, macroeconomic forecasting and nowcasting, monetary policy, and causal inference in time series."
   },
   {
     "objectID": "index.html#recent-work",
     "href": "index.html#recent-work",
     "title": "Danila Maroz",
     "section": "Recent Work",
-    "text": "Recent Work\nComovement of Economic Activity During the Covid Recession (with James H. Stock and Mark W. Watson)\nNegative Control Identification of Monetary Policy (Job Market Paper)"
+    "text": "Recent Work\nComovement of Economic Activity During the Covid Recession (with James H. Stock and Mark W. Watson), December 2021\nNegative Control Identification of Monetary Policy, April 2024"
   },
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Econometric Methods for Applied Research Teaching Fellow for Prof. Will Dobbie, 2023\nTime Series Analysis Teaching Fellow for Prof. Anna Mikusheva, 2022\nAdvanced Topics in Econometrics Teaching Fellow for Prof. Bryan Graham, 2021\nPrinciples of Econometrics (core) Teaching Fellow for Prof. Elie Tamer, 2020\n\n\n\n\nIntroduction to Econometrics Teaching Fellow for Prof. Davide Pettenuzzo, 2022\nIntermediate Macroeconomics Teaching Fellow for Prof. Chris Foote, 2021, 2022\nEconomics of European Integration Teaching Fellow for Prof. Hans-Helmut Kotz, 2021"
+    "text": "Econometric Methods for Applied Research, Harvard Kennedy School Teaching Fellow for Prof. Will Dobbie, Spring 2023\nTime Series Analysis, Harvard Economics Teaching Fellow for Prof. Anna Mikusheva, Fall 2022\nAdvanced Topics in Econometrics, Harvard Economics Teaching Fellow for Prof. Bryan Graham, Spring 2021\nPrinciples of Econometrics (PhD core), Harvard Economics Teaching Fellow for Prof. Elie Tamer, Fall 2020\n\n\n\nIntroduction to Econometrics, Harvard Economics Teaching Fellow for Prof. Davide Pettenuzzo, Fall 2022\nIntermediate Macroeconomics, Harvard Economics Teaching Fellow for Prof. Chris Foote, Spring 2021 and Spring 2022\nEconomics of European Integration, Harvard Economics Teaching Fellow for Prof. Hans-Helmut Kotz, Fall 2021"
   },
   {
     "objectID": "teaching.html#harvard-university",
     "href": "teaching.html#harvard-university",
     "title": "Teaching",
     "section": "",
-    "text": "Econometric Methods for Applied Research Teaching Fellow for Prof. Will Dobbie, 2023\nTime Series Analysis Teaching Fellow for Prof. Anna Mikusheva, 2022\nAdvanced Topics in Econometrics Teaching Fellow for Prof. Bryan Graham, 2021\nPrinciples of Econometrics (core) Teaching Fellow for Prof. Elie Tamer, 2020\n\n\n\n\nIntroduction to Econometrics Teaching Fellow for Prof. Davide Pettenuzzo, 2022\nIntermediate Macroeconomics Teaching Fellow for Prof. Chris Foote, 2021, 2022\nEconomics of European Integration Teaching Fellow for Prof. Hans-Helmut Kotz, 2021"
+    "text": "Econometric Methods for Applied Research, Harvard Kennedy School Teaching Fellow for Prof. Will Dobbie, Spring 2023\nTime Series Analysis, Harvard Economics Teaching Fellow for Prof. Anna Mikusheva, Fall 2022\nAdvanced Topics in Econometrics, Harvard Economics Teaching Fellow for Prof. Bryan Graham, Spring 2021\nPrinciples of Econometrics (PhD core), Harvard Economics Teaching Fellow for Prof. Elie Tamer, Fall 2020\n\n\n\nIntroduction to Econometrics, Harvard Economics Teaching Fellow for Prof. Davide Pettenuzzo, Fall 2022\nIntermediate Macroeconomics, Harvard Economics Teaching Fellow for Prof. Chris Foote, Spring 2021 and Spring 2022\nEconomics of European Integration, Harvard Economics Teaching Fellow for Prof. Hans-Helmut Kotz, Fall 2021"
   },
   {
     "objectID": "teaching.html#bocconi-university",
@@ -84,59 +112,38 @@
     "text": "Bocconi University\nIntroductory Financial Econometrics Teaching Fellow for Prof. Carlo Favero, 2017"
   },
   {
-    "objectID": "teaching.html#teaching-interests",
-    "href": "teaching.html#teaching-interests",
-    "title": "Teaching",
-    "section": "Teaching Interests",
-    "text": "Teaching Interests\nMy teaching focuses on:\n\nApplied econometric methods\nTime series analysis\nCausal inference\nMacroeconomic theory\nEmpirical research methods"
-  },
-  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Comovement of Economic Activity During the Covid Recession with James H. Stock and Mark W. Watson\nNegative Control Identification of Monetary Policy (Job Market Paper)\nThis research introduces a novel identification method for monetary policy analysis using the negative control approach. The method combines elements of conditional exogeneity and instrumental variables while avoiding traditional exogeneity assumptions. Rather than relying solely on exogeneity, it leverages “endogeneity as much as exogeneity” by focusing on the confounding mechanism itself.\nThe paper applies this approach to identify causal effects of market interest rates on macroeconomic outcomes using: - Macroeconomic news measures - Fed policy indicators - Two critical orthogonality restrictions\nThe empirical application benchmarked against prior IV-based research (Bauer and Swanson, 2023) suggests that improper use of additional observable variables may underestimate monetary policy’s actual impact on the economy."
+    "text": "Comovement of Economic Activity During the Covid Recession with James H. Stock and Mark W. Watson, December 2021 PDF\nThis paper asks whether the comovement of economic activity across different sectors in the United States was different during the Covid recession than during preceding recessions. A dynamic factor model fit to data for the pre-Covid period is used to characterize historical patterns of comovement. When extrapolated over the Covid period, the fitted values from this model show how the various sectors were predicted to evolve based on their pre-Covid correlations. The paper documents large deviations from these predicted patterns. Including an additional factor for the Covid period improves the fit substantially. This new “Covid factor” takes on large values from March to June 2020, but was less important after June 2020. This Covid-factor augmented model provides a parsimonious representation of comovement during the Covid recession and its aftermath.\nMethod applied in Federal Reserve Board FEDS Working Papers 2020-024r1 (Ahn and Luciani, “Common and Idiosyncratic Inflation”) and 2024-099 (Barigozzi, Lissona and Luciani, “Measuring the Euro Area Output Gap”).\nNegative Control Identification of Monetary Policy April 2024 PDF\nThis paper explores a novel identification method in the setting of monetary policy. The negative control approach borrows ideas from conditional exogeneity and IV methods but dispenses with exogeneity assumptions, shifting the focus to the confounding mechanism, so that endogeneity can be exploited as much as exogeneity. Pioneered by Miao, Geng and Tchetgen Tchetgen (2018) in biostatistics, the approach uses additional variables and a set of orthogonality conditions to construct a proxy for the endogenous component and block omitted variable bias. This is the first application of the negative control approach in a macroeconomic setting. To identify the causal effects of market interest rates on macroeconomic outcomes, I use macroeconomic news and measures of Fed policy as additional variables, with two key orthogonality conditions: (1) macroeconomic news affects Fed policy and market rates only through expectations of the unobserved state of the economy, and (2) Fed policy affects macroeconomic outcomes only through market interest rates. A simple state space model supports the reasoning, and the empirical application is benchmarked against the IV approach of Bauer and Swanson (2023). The estimates suggest that improper use of additional observables may understate the impact of monetary policy."
   },
   {
     "objectID": "research.html#working-papers",
     "href": "research.html#working-papers",
     "title": "Research",
     "section": "",
-    "text": "Comovement of Economic Activity During the Covid Recession with James H. Stock and Mark W. Watson\nNegative Control Identification of Monetary Policy (Job Market Paper)\nThis research introduces a novel identification method for monetary policy analysis using the negative control approach. The method combines elements of conditional exogeneity and instrumental variables while avoiding traditional exogeneity assumptions. Rather than relying solely on exogeneity, it leverages “endogeneity as much as exogeneity” by focusing on the confounding mechanism itself.\nThe paper applies this approach to identify causal effects of market interest rates on macroeconomic outcomes using: - Macroeconomic news measures - Fed policy indicators - Two critical orthogonality restrictions\nThe empirical application benchmarked against prior IV-based research (Bauer and Swanson, 2023) suggests that improper use of additional observable variables may underestimate monetary policy’s actual impact on the economy."
-  },
-  {
-    "objectID": "research.html#presentations",
-    "href": "research.html#presentations",
-    "title": "Research",
-    "section": "Presentations",
-    "text": "Presentations\nConsumer Science Summit (CSS), Amazon Causal Macroeconomic Analysis in State Space Models"
+    "text": "Comovement of Economic Activity During the Covid Recession with James H. Stock and Mark W. Watson, December 2021 PDF\nThis paper asks whether the comovement of economic activity across different sectors in the United States was different during the Covid recession than during preceding recessions. A dynamic factor model fit to data for the pre-Covid period is used to characterize historical patterns of comovement. When extrapolated over the Covid period, the fitted values from this model show how the various sectors were predicted to evolve based on their pre-Covid correlations. The paper documents large deviations from these predicted patterns. Including an additional factor for the Covid period improves the fit substantially. This new “Covid factor” takes on large values from March to June 2020, but was less important after June 2020. This Covid-factor augmented model provides a parsimonious representation of comovement during the Covid recession and its aftermath.\nMethod applied in Federal Reserve Board FEDS Working Papers 2020-024r1 (Ahn and Luciani, “Common and Idiosyncratic Inflation”) and 2024-099 (Barigozzi, Lissona and Luciani, “Measuring the Euro Area Output Gap”).\nNegative Control Identification of Monetary Policy April 2024 PDF\nThis paper explores a novel identification method in the setting of monetary policy. The negative control approach borrows ideas from conditional exogeneity and IV methods but dispenses with exogeneity assumptions, shifting the focus to the confounding mechanism, so that endogeneity can be exploited as much as exogeneity. Pioneered by Miao, Geng and Tchetgen Tchetgen (2018) in biostatistics, the approach uses additional variables and a set of orthogonality conditions to construct a proxy for the endogenous component and block omitted variable bias. This is the first application of the negative control approach in a macroeconomic setting. To identify the causal effects of market interest rates on macroeconomic outcomes, I use macroeconomic news and measures of Fed policy as additional variables, with two key orthogonality conditions: (1) macroeconomic news affects Fed policy and market rates only through expectations of the unobserved state of the economy, and (2) Fed policy affects macroeconomic outcomes only through market interest rates. A simple state space model supports the reasoning, and the empirical application is benchmarked against the IV approach of Bauer and Swanson (2023). The estimates suggest that improper use of additional observables may understate the impact of monetary policy."
   },
   {
     "objectID": "research.html#research-interests",
     "href": "research.html#research-interests",
     "title": "Research",
     "section": "Research Interests",
-    "text": "Research Interests\n\nMacroeconomic forecasting\nTime series econometrics\nCausal inference\nState space models\nBayesian and frequentist methods"
+    "text": "Research Interests\n\nBayesian and frequentist state space models\nStructural VAR identification and dynamic factor models\nMacroeconomic forecasting and nowcasting\nMonetary policy\nCausal inference in time series"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m an economist and researcher working at the intersection of macroeconomics and econometrics, with a focus on causal inference and forecasting in data-rich environments.\nI was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now work in New York, where I continue to explore how modern econometric methods can help us understand macroeconomic dynamics.\nBeyond research, I enjoy:\n\nChess - strong amateur player who enjoys both blitz and classical games\nTennis - NTRP 3.5 level, playing regularly in NYC\nKitesurfing & Waterskiing - former professional athlete with years of competitive experience\nWriting - essays and prose on economics, philosophy, and other topics\nLanguages - fluent in Belarusian, Russian, English, and Italian; conversational French"
+    "text": "I’m an economist working at the intersection of macroeconomics and econometrics, with a focus on forecasting and causal inference in data-rich environments.\nI was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now live in New York. Outside of work, I enjoy chess, tennis and writing."
   },
   {
     "objectID": "about.html#about-me",
     "href": "about.html#about-me",
     "title": "About",
     "section": "",
-    "text": "I’m an economist and researcher working at the intersection of macroeconomics and econometrics, with a focus on causal inference and forecasting in data-rich environments.\nI was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now work in New York, where I continue to explore how modern econometric methods can help us understand macroeconomic dynamics.\nBeyond research, I enjoy:\n\nChess - strong amateur player who enjoys both blitz and classical games\nTennis - NTRP 3.5 level, playing regularly in NYC\nKitesurfing & Waterskiing - former professional athlete with years of competitive experience\nWriting - essays and prose on economics, philosophy, and other topics\nLanguages - fluent in Belarusian, Russian, English, and Italian; conversational French"
-  },
-  {
-    "objectID": "about.html#about-this-site",
-    "href": "about.html#about-this-site",
-    "title": "About",
-    "section": "About This Site",
-    "text": "About This Site\nThis website is built with Quarto and hosted on GitHub Pages. The source code is available on GitHub."
+    "text": "I’m an economist working at the intersection of macroeconomics and econometrics, with a focus on forecasting and causal inference in data-rich environments.\nI was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now live in New York. Outside of work, I enjoy chess, tennis and writing."
   }
 ]
