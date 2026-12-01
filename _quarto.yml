@@ -1,8 +1,11 @@
 project:
   type: website
+  resources:
+    - CNAME
 
 website:
   title: "Danila Maroz"
+  site-url: "https://danilamaroz.com"
   navbar:
     left:
       - href: index.qmd

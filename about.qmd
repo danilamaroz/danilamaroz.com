@@ -4,18 +4,6 @@ title: "About"
 
 ## About Me
 
-I'm an economist and researcher working at the intersection of macroeconomics and econometrics, with a focus on causal inference and forecasting in data-rich environments.
+I'm an economist working at the intersection of macroeconomics and econometrics, with a focus on forecasting and causal inference in data-rich environments.
 
-I was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now work in New York, where I continue to explore how modern econometric methods can help us understand macroeconomic dynamics.
-
-Beyond research, I enjoy:
-
-- **Chess** - strong amateur player who enjoys both blitz and classical games
-- **Tennis** - NTRP 3.5 level, playing regularly in NYC
-- **Kitesurfing & Waterskiing** - former professional athlete with years of competitive experience
-- **Writing** - essays and prose on economics, philosophy, and other topics
-- **Languages** - fluent in Belarusian, Russian, English, and Italian; conversational French
-
-## About This Site
-
-This website is built with [Quarto](https://quarto.org) and hosted on GitHub Pages. The source code is available on [GitHub](https://github.com/danilamaroz/danilamaroz.com).
+I was born and raised in Belarus, studied in Italy (Rome and Milan), and completed my PhD at Harvard. I now live in New York. Outside of work, I enjoy chess, tennis and writing.

@@ -4,33 +4,26 @@ title: "Research"
 
 ## Working Papers
 
-**Comovement of Economic Activity During the Covid Recession**
-with James H. Stock and Mark W. Watson
+**Comovement of Economic Activity During the Covid Recession**<br>
+with James H. Stock and Mark W. Watson, December 2021<br>
+[PDF](https://www.princeton.edu/~mwatson/papers/Covid_Factor_20211215.pdf)
 
-**Negative Control Identification of Monetary Policy** (Job Market Paper)
+This paper asks whether the comovement of economic activity across different sectors in the United States was different during the Covid recession than during preceding recessions. A dynamic factor model fit to data for the pre-Covid period is used to characterize historical patterns of comovement. When extrapolated over the Covid period, the fitted values from this model show how the various sectors were predicted to evolve based on their pre-Covid correlations. The paper documents large deviations from these predicted patterns. Including an additional factor for the Covid period improves the fit substantially. This new "Covid factor" takes on large values from March to June 2020, but was less important after June 2020. This Covid-factor augmented model provides a parsimonious representation of comovement during the Covid recession and its aftermath.
 
-This research introduces a novel identification method for monetary policy analysis using the negative control approach. The method combines elements of conditional exogeneity and instrumental variables while avoiding traditional exogeneity assumptions. Rather than relying solely on exogeneity, it leverages "endogeneity as much as exogeneity" by focusing on the confounding mechanism itself.
+*Method applied in Federal Reserve Board FEDS Working Papers [2020-024r1](https://www.federalreserve.gov/econres/feds/files/2020024r1pap.pdf) (Ahn and Luciani, "Common and Idiosyncratic Inflation") and [2024-099](https://www.federalreserve.gov/econres/feds/files/2024099pap.pdf) (Barigozzi, Lissona and Luciani, "Measuring the Euro Area Output Gap").*
 
-The paper applies this approach to identify causal effects of market interest rates on macroeconomic outcomes using:
-- Macroeconomic news measures
-- Fed policy indicators
-- Two critical orthogonality restrictions
+**Negative Control Identification of Monetary Policy**<br>
+April 2024<br>
+[PDF](files/Maroz_Negative_Control_Monetary_Policy.pdf)
 
-The empirical application benchmarked against prior IV-based research (Bauer and Swanson, 2023) suggests that improper use of additional observable variables may underestimate monetary policy's actual impact on the economy.
-
----
-
-## Presentations
-
-**Consumer Science Summit (CSS)**, Amazon
-*Causal Macroeconomic Analysis in State Space Models*
+This paper explores a novel identification method in the setting of monetary policy. The negative control approach borrows ideas from conditional exogeneity and IV methods but dispenses with exogeneity assumptions, shifting the focus to the confounding mechanism, so that endogeneity can be exploited as much as exogeneity. Pioneered by Miao, Geng and Tchetgen Tchetgen (2018) in biostatistics, the approach uses additional variables and a set of orthogonality conditions to construct a proxy for the endogenous component and block omitted variable bias. This is the first application of the negative control approach in a macroeconomic setting. To identify the causal effects of market interest rates on macroeconomic outcomes, I use macroeconomic news and measures of Fed policy as additional variables, with two key orthogonality conditions: (1) macroeconomic news affects Fed policy and market rates only through expectations of the unobserved state of the economy, and (2) Fed policy affects macroeconomic outcomes only through market interest rates. A simple state space model supports the reasoning, and the empirical application is benchmarked against the IV approach of Bauer and Swanson (2023). The estimates suggest that improper use of additional observables may understate the impact of monetary policy.
 
 ---
 
 ## Research Interests
 
-- Macroeconomic forecasting
-- Time series econometrics
-- Causal inference
-- State space models
-- Bayesian and frequentist methods
+- Bayesian and frequentist state space models
+- Structural VAR identification and dynamic factor models
+- Macroeconomic forecasting and nowcasting
+- Monetary policy
+- Causal inference in time series

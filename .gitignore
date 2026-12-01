@@ -1,2 +1,4 @@
 /.quarto/
 **/*.quarto_ipynb
+/_cv/*
+!/_cv/CV_Danila_Maroz.tex

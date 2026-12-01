@@ -4,36 +4,53 @@ title: "Curriculum Vitae"
 
 **[Download CV (PDF)](files/CV_Danila_Maroz.pdf)**
 
+## Employment
+
+**Economist II** | Amazon, New York | Jul 2026 – present
+
+**Postdoctoral Scientist** | Amazon, New York | Sep 2024 – Jul 2026
+
 ## Education
 
-**PhD in Economics** | Harvard University | 2018 - 2024
-: Primary fields: Macroeconomics and Econometrics
-: Advisors: James H. Stock, Anna Mikusheva, Gabriel Chodorow-Reich
+**PhD in Economics** | Harvard University | 2018 – 2024
+: Fields: Macroeconomics, Econometrics
+: Committee: James H. Stock, Anna Mikusheva, Gabriel Chodorow-Reich
+: Dissertation Completion Fellowship, Harvard GSAS (2023–24)
 
-**MSc in Economics and Social Sciences** | Bocconi University | 2015 - 2018
+**MSc in Economics and Social Sciences**, summa cum laude | Bocconi University | 2015 – 2018
 
-**BA in Economics and Business** | LUISS University | 2012 - 2015
+**BA in Economics and Business**, summa cum laude | LUISS University | 2012 – 2015
 
-## Work Experience
+## Working Papers
 
-**Postdoctoral Researcher** | Amazon, New York | 2024 - Present
-: SCOT Topline Science Team
-: Macroeconomic forecasting, causal analysis, state space modeling
+[Comovement of Economic Activity During the Covid Recession](https://www.princeton.edu/~mwatson/papers/Covid_Factor_20211215.pdf) (with James H. Stock and Mark W. Watson), December 2021
 
-**Teaching Fellow & Assistant** | Harvard & Bocconi | 2017 - 2023
-: PhD-level econometrics, undergraduate macro and econometrics
+[Negative Control Identification of Monetary Policy](files/Maroz_Negative_Control_Monetary_Policy.pdf), April 2024
 
-**Research Assistant** | Harvard & Bocconi | 2017 - 2020
-: NBER working papers, fiscal policy research
+See [Research](research.html) for abstracts.
 
-## Technical Skills
+## Professional Service
 
-**Programming**: R, Python, Julia, MATLAB, SQL
+Referee, *Journal of Applied Econometrics*
 
-**Tools**: PyTorch, Pyro, LLM APIs, Git, LaTeX
+## Teaching
 
-**Methods**: State space models, BVARs, SVARs, PCA, DiD, causal inference, GMM
+Teaching Fellow at Harvard University (2020–2023) for graduate courses in econometrics and time series and for undergraduate courses in econometrics and macroeconomics; Teaching Fellow at Bocconi University (2017). See [Teaching](teaching.html) for details.
+
+## Research Assistance
+
+"Reopening Scenarios," NBER (Baqaee, Farhi, Mina, Stock), 2020
+
+"Identification of and Correction for Publication Bias" (Andrews and Kasy), 2019
+
+"Austerity: When It Works and When It Doesn't" (Alesina, Favero, Giavazzi), 2017–2018
+
+## Skills
+
+**Programming**: Python, R, Julia, MATLAB, SQL
+
+**Methods**: State space models, Bayesian VARs, structural VARs, dynamic factor models, causal inference
 
 ## Languages
 
-Belarusian (Native) | Russian (Native) | English (Fluent) | Italian (Fluent) | French (Conversational)
+Belarusian (native), Russian (native), English (fluent), Italian (fluent), French (intermediate)

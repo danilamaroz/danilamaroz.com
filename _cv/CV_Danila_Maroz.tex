@@ -1,0 +1,94 @@
+% Academic CV for danilamaroz.com.
+% Source lives in _cv/ (underscore prefix: ignored by Quarto, never published).
+% Build: cd _cv && pdflatex CV_Danila_Maroz.tex && cp CV_Danila_Maroz.pdf ../files/
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{crimson}{HTML}{A51C30}
+\hypersetup{colorlinks=true, urlcolor=crimson, linkcolor=crimson}
+\pagestyle{plain}
+\raggedbottom
+\raggedright
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+
+\newenvironment{entries}{\begin{itemize}[leftmargin=0pt, label={}, itemsep=6pt, topsep=2pt]}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Danila Maroz}\\[6pt]
+  New York, NY \,$\cdot$\,
+  \href{mailto:danila.maroz@gmail.com}{danila.maroz@gmail.com} \,$\cdot$\,
+  \href{https://danilamaroz.com}{danilamaroz.com} \,$\cdot$\,
+  \href{https://scholar.google.com/citations?user=puuC7MgAAAAJ}{Google Scholar}
+\end{center}
+
+\section*{Employment}
+\begin{entries}
+  \item \textbf{Amazon}, New York, NY \\
+  Economist II \hfill Jul 2026 -- present \\
+  Postdoctoral Scientist \hfill Sep 2024 -- Jul 2026
+\end{entries}
+
+\section*{Education}
+\begin{entries}
+  \item \textbf{Harvard University} \hfill 2018 -- 2024 \\
+  Ph.D.\ in Economics \\
+  Fields: Macroeconomics, Econometrics \\
+  Committee: James H.\ Stock, Anna Mikusheva (MIT), Gabriel Chodorow-Reich \\
+  Dissertation Completion Fellowship, Harvard GSAS (2023--24)
+  \item \textbf{Bocconi University} \hfill 2015 -- 2018 \\
+  M.Sc.\ in Economics and Social Sciences, \textit{summa cum laude}
+  \item \textbf{LUISS University} \hfill 2012 -- 2015 \\
+  B.A.\ in Economics and Business, \textit{summa cum laude}
+\end{entries}
+
+\section*{Working Papers}
+\begin{entries}
+  \item ``\href{https://www.princeton.edu/~mwatson/papers/Covid_Factor_20211215.pdf}{Comovement of Economic Activity During the Covid Recession},'' with James H.\ Stock and Mark W.\ Watson, December 2021.
+  \item ``\href{https://danilamaroz.com/files/Maroz_Negative_Control_Monetary_Policy.pdf}{Negative Control Identification of Monetary Policy},'' April 2024.
+\end{entries}
+
+\section*{Professional Service}
+\begin{entries}
+  \item Referee, \textit{Journal of Applied Econometrics}
+\end{entries}
+
+\section*{Teaching Fellow}
+\begin{entries}
+  \item Econometric Methods for Applied Research (graduate), HKS, for Will Dobbie \hfill Spring 2023
+  \item Time Series Analysis (graduate), Harvard, for Anna Mikusheva \hfill Fall 2022
+  \item Introduction to Econometrics, Harvard, for Davide Pettenuzzo \hfill Fall 2022
+  \item Intermediate Macroeconomics, Harvard, for Chris Foote \hfill Spring 2021, Spring 2022
+  \item Economics of European Integration, Harvard, for Hans-Helmut Kotz \hfill Fall 2021
+  \item Advanced Topics in Econometrics (graduate), Harvard, for Bryan Graham \hfill Spring 2021
+  \item Principles of Econometrics (Ph.D.\ core), Harvard, for Elie Tamer \hfill Fall 2020
+  \item Introductory Financial Econometrics, Bocconi University, for Carlo Favero \hfill 2017
+\end{entries}
+
+\section*{Research Assistance}
+\begin{entries}
+  \item ``Reopening Scenarios,'' NBER (Baqaee, Farhi, Mina, and Stock) \hfill 2020
+  \item ``Identification of and Correction for Publication Bias'' (Andrews and Kasy) \hfill 2019
+  \item ``Austerity: When It Works and When It Doesn't'' (Alesina, Favero, and Giavazzi) \hfill 2017 -- 2018
+\end{entries}
+
+\section*{Skills and Languages}
+\begin{entries}
+  \item \textbf{Programming:} Python, R, Julia, MATLAB, SQL
+  \item \textbf{Languages:} Belarusian (native), Russian (native), English (fluent), Italian (fluent), French (intermediate)
+\end{entries}
+
+\end{document}

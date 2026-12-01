@@ -10,39 +10,29 @@ page-layout: full
 
 ## Danila Maroz {.crimson}
 
-**Postdoctoral Researcher** | Amazon | New York, NY
+**Economist II** | Amazon | New York, NY
 
-Developing macroeconomic forecasting models and conducting causal inference research using state space methods and time series econometrics.
+I am an economist working on macroeconomic forecasting, time series econometrics and causal inference. I joined Amazon in 2024 as a Postdoctoral Scientist and became an Economist II in 2026.
 
-[CV](cv.html) | [Research](research.html)
+I received my PhD in Economics from Harvard University in 2024, where I was advised by [James H. Stock](https://scholar.harvard.edu/stock), [Anna Mikusheva](https://economics.mit.edu/people/faculty/anna-mikusheva) and [Gabriel Chodorow-Reich](https://scholar.harvard.edu/chodorow-reich). Before that, I studied at Bocconi University (MSc) and LUISS University (BA).
+
+[CV (PDF)](files/CV_Danila_Maroz.pdf) | [Google Scholar](https://scholar.google.com/citations?user=puuC7MgAAAAJ) | [Research](research.html)<br>
 **Email:** danila dot maroz at gmail dot com
-
-**PhD in Economics** | Harvard University | 2024<br>
-**MSc in Economics** | Bocconi University | 2018<br>
-**BA in Economics** | LUISS University | 2015
 
 </div>
 :::
 
 ---
 
-I received my PhD in Economics from Harvard University in 2024, specializing in **Macroeconomics and Econometrics**. My advisors were [James H. Stock](https://scholar.harvard.edu/stock), [Anna Mikusheva](https://economics.mit.edu/people/faculty/anna-mikusheva), and [Gabriel Chodorow-Reich](https://scholar.harvard.edu/chodorow-reich).
-
----
-
 ## Research Interests
 
-My research focuses on developing and applying econometric methods in macroeconomic contexts, particularly in data-rich environments. I work with:
-
-- State space models (Bayesian and frequentist)
-- Causal inference methods
-- Time series econometrics
-- Macroeconomic forecasting
+Bayesian and frequentist state space models, structural VAR identification, dynamic factor models, macroeconomic forecasting and nowcasting, monetary policy, and causal inference in time series.
 
 ---
 
 ## Recent Work
 
-**Comovement of Economic Activity During the Covid Recession** (with James H. Stock and Mark W. Watson)
+**[Comovement of Economic Activity During the Covid Recession](https://www.princeton.edu/~mwatson/papers/Covid_Factor_20211215.pdf)**
+(with James H. Stock and Mark W. Watson), December 2021
 
-**Negative Control Identification of Monetary Policy** (Job Market Paper)
+**[Negative Control Identification of Monetary Policy](files/Maroz_Negative_Control_Monetary_Policy.pdf)**, April 2024
